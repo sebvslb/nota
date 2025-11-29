@@ -1,0 +1,2 @@
+# nota
+NOTA PERIODISTICA
